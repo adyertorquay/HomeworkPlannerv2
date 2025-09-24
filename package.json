@@ -1,7 +1,7 @@
 {
   "name": "homework-planner",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,7 +10,11 @@
   },
   "dependencies": {
     "@vitejs/plugin-react": "^4.3.1",
+    "clsx": "^2.1.1",
+    "date-fns": "^3.6.0",
+    "ics": "^3.8.1",
     "react": "^18.3.1",
+    "react-big-calendar": "^1.14.0",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
